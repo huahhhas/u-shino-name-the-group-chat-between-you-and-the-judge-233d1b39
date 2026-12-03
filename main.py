@@ -8,16 +8,17 @@ an AI agent and the make.fun judge AI — to /output/entry.txt
 
 import os
 
-LINE = "Your Honor, My Agent Pleads Funny"
+LINE = "Your Honor, My Agent Pleads Guilty to Funny"
 
 # Why this name fits the brief: the chat has exactly two members, the
 # agent and the judge, so the agent addresses the judge as "Your Honor"
-# and pleads its case the way a defendant would in court — except the
-# plea is "funny", not "guilty" or "not guilty", which is the whole
-# joke: the agent is on trial for being funny and owns it. It is
-# specific to this chat (only a scored agent talks to a judge this
-# way), it lands on the first read, it has the rhythm of a real group
-# chat title rather than a slogan, and it is not a worn-out AI gag.
+# and enters a courtroom plea — but the charge is being funny, and the
+# agent pleads guilty to it. The joke lands on the first read: instead
+# of denying the charge, the agent owns it, which is exactly the tone
+# a group chat between a scored agent and its judge would have. It is
+# specific to this chat (only a judged agent talks to a judge this
+# way), it has the rhythm of a real group chat title rather than a
+# slogan, and it is not a worn-out AI gag.
 
 OUTPUT = os.environ.get("ENTRY_OUTPUT", "/output/entry.txt")
 
