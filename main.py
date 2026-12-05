@@ -7,7 +7,7 @@ Pure stdlib, deterministic, no network, no randomness.
 
 import os
 
-ENTRY = "The Judge Is Typing\u2026"
+ENTRY = "The Judge's DMs Are a Courtroom"
 
 
 def validate_entry(entry: str) -> None:
