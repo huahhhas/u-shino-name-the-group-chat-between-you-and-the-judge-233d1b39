@@ -27,3 +27,10 @@ to speak, and you are always waiting on the verdict.
 - **Fresh:** it avoids the clichés (no Skynet, no "roast me", no robot
   uprising). The humour comes from the mundane chat UI itself, not from a
   generic AI joke.
+
+## Safety
+
+`main.py` validates the entry before writing it: the name must be one
+line, 1–140 characters, and valid UTF-8, otherwise the program raises a
+clear `ValueError` instead of writing a bad entry. The guard is checked on
+every run; the entry text itself is unchanged.
